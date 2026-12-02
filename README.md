@@ -6,7 +6,7 @@
 <br>
 
 # Kyle Dickinson
-**Mathematics @ Carnegie Mellon University · Class of 2029**
+**Mathematics @ Carnegie Mellon University**
 
 <br>
 
